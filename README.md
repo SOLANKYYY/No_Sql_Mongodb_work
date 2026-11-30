@@ -1,30 +1,17 @@
-# MongoDB Lab and Mini Project Submission
+# MongoDB labs and Signal Desk
 
-**Name:** Solanki Om Narendra  
-**USN:** 24BTRCL190  
-**Class:** AIML-B  
-**Faculty:** Sujeet S Jagtap  
-**Subject:** 23CSE528: NoSQL Database using MongoDB
+This repository collects Om Solanki’s 18 MongoDB experiments and the report for Signal Desk, a separate application that uses MongoDB. The labs move from modelling documents and running queries to replication, sharding and vector search. Each chapter has a README that explains the exercise and points to the available implementation or evidence.
 
-[Final submission overview for all 18 experiments](experiments/README.md)
+**[Browse all 18 experiments](experiments/README.md)** · [Read the consolidated lab report](reports/MongoDB_Lab_Experiments_01_to_18.pdf) · [Find the Signal Desk source](mini-project/SOURCE.md)
 
-## Reports for printing
+## Choose a starting point
 
-- [Lab Experiments 01-18](reports/MongoDB_Lab_Experiments_01_to_18.pdf): one experiment per page, with Aim, Objective, Work Done / Procedure, Result and the available Docker Hub link. A consolidated Docker index follows the experiments.
-- [Mini Project Report](reports/Signal_Desk_Mini_Project_Report.pdf): Building and Deploying an LLM/SLM-Backed Chat Application on MongoDB, using all eight required sections.
-
-Print the two PDFs separately for submission.
-
-## Folder guide
-
-| Folder/file | What it contains and why |
-|---|---|
-| experiments/Chapter_01 to Chapter_18 | Each experiment keeps its code, datasets, original reports and evidence together, preserving relative paths. |
-| mini-project/SOURCE.md | Links to the separately maintained Signal Desk repository and live application; no duplicate mini-project source is stored here. |
-| reports | The two revised consolidated PDFs. |
-| DOCKER_HUB_LINKS.md | Docker links and their publication evidence status. The same information is also in the lab PDF. |
-| FILE_MANIFEST.json | File origins and checksums for the organised submission. |
-| SUBMISSION_NOTES.md | Provenance, metadata corrections and evidence limitations. |
+| If you want to… | Open |
+| --- | --- |
+| See how documents are queried and joined | [Query APIs and bulk operations](experiments/Chapter_04/) and [aggregation pipelines](experiments/Chapter_05/) |
+| Explore how a database handles failures and scale | [Replica sets and failover](experiments/Chapter_08/) and [sharding](experiments/Chapter_11/) |
+| Follow the retrieval experiment | [Vector search and RAG foundations](experiments/Chapter_17/) |
+| Review the mini-project | [Signal Desk report](reports/Signal_Desk_Mini_Project_Report.pdf), [application repository](https://github.com/SOLANKYYY/signal-desk) and [live sign-in page](https://signal-desk-xi-seven.vercel.app/) |
 
 ## Experiment index
 
@@ -49,12 +36,12 @@ Print the two PDFs separately for submission.
 | [17](experiments/Chapter_17/) | Vector Search and RAG Foundations |
 | [18](experiments/Chapter_18/) | Comparative Threat-Intelligence Capstone |
 
-## Running the work
+## Run an exercise
 
-Use the README, requirements and setup scripts inside the selected chapter. Configure private credentials locally; never commit .env files or private keys. Model downloads are intentionally excluded and can be obtained using Chapter 17 setup. Historical results are retained as supplied evidence; database workloads and Docker publication were not rerun during this packaging task.
+Open the selected chapter and follow its README. Dependencies, datasets and startup commands vary by experiment. For chapters that use containers, the [Docker Hub index](DOCKER_HUB_LINKS.md) records the image links and the publication evidence available for each one. Chapter 17 documents its model download separately.
 
-Chapters 11 and 12 are included in the same numbered structure. Their original root folders remain on GitHub to preserve existing links. Chapter 15 duplicate nested ZIP content was deduplicated. Source code availability does not imply that every live test has been completed.
+The [file manifest](FILE_MANIFEST.json) records file origins and checksums. The [submission notes](SUBMISSION_NOTES.md) explain how the material was assembled and where evidence is incomplete. Chapters 11 and 12 also retain their original submission directories to preserve earlier links.
 
-The mini project is Signal Desk, maintained at https://github.com/SOLANKYYY/signal-desk and hosted at https://signal-desk-xi-seven.vercel.app/. Its separate report describes that application and its features. Chapter 17 remains a standalone laboratory experiment; its results are not mini-project results.
+## Reports
 
-Repository: https://github.com/SOLANKYYY/No_Sql_Mongodb_work
+The [lab report](reports/MongoDB_Lab_Experiments_01_to_18.pdf) gives each experiment a page with its objective, procedure and result, followed by a Docker index. The [Signal Desk report](reports/Signal_Desk_Mini_Project_Report.pdf) covers the chat application and its MongoDB integration. They are separate PDFs for printing. Application development and deployment instructions are in the [Signal Desk repository](https://github.com/SOLANKYYY/signal-desk).
